@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AppInsign/AppInsign.csproj" />
+  <Project Path="BLL/BLL.csproj" />
+  <Project Path="DAL/DAL.csproj" />
+  <Project Path="Domain/Domain.csproj" />
+</Solution>
